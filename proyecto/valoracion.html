@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valoración del Servicio</title>
+  <link rel="stylesheet" href="estilos1.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>⭐ Valoración del Servicio</h1>
+    <p>Tu opinión es importante para mejorar nuestra atención</p>
+  </header>
+
+  <!-- Barra de navegación -->
+  <nav class="navbar">
+      <a href="index.html">Inicio</a>
+    <a href="#valorar">Valorar</a>
+  </nav>
+
+  <!-- Sección de inicio -->
+  <section id="inicio" class="seccion">
+    <div class="card">
+      <h2>Bienvenido</h2>
+      <p>Gracias por visitar nuestra página. Aquí podrás compartir tu experiencia con nosotros.</p>
+    </div>
+  </section>
+
+  <!-- Sección de valoración -->
+  <section id="valorar" class="seccion">
+    <div class="card contenedor">
+      <h2>¿Cómo calificarías nuestro servicio?</h2>
+      
+      <div class="estrellas">
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+        <span class="star">&#9733;</span>
+      </div>
+
+      <textarea id="comentario" placeholder="Escribe aquí tu comentario..."></textarea>
+      <button onclick="enviarValoracion()">Enviar valoración</button>
+
+      <div id="resultado"></div>
+    </div>
+  </section>
+
+  <!-- Sección de contacto -->
+  <section id="contacto" class="seccion">
+    <div class="card">
+      <h2>Contacto</h2>
+      <p>Si tienes alguna sugerencia adicional, puedes comunicarte con nosotros a través de nuestras redes sociales.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <small>Seguimos trabajando para mejorar tu experiencia 🚀</small>
+  </footer>
+
+  <script src="script1.js" defer></script>
+</body>
+</html>

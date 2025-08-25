@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #e0e0e0; /* gris claro para texto */
+  background: url('https://sdmntprwestus3.oaiusercontent.com/files/00000000-4bb0-61fd-a3b6-30c091b08ee2/raw?se=2025-08-25T01%3A30%3A26Z&sp=r&sv=2024-08-04&sr=b&scid=8101db30-90ec-5704-af97-78be26c3100b&skoid=0da8417a-a4c3-4a19-9b05-b82cee9d8868&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-25T00%3A23%3A35Z&ske=2025-08-26T00%3A23%3A35Z&sks=b&skv=2024-08-04&sig=FRvaB8HIbz99dEQSLT1k2e04xGVCp2Yqbub4OdsOcWE%3D') no-repeat center center/cover;
+  position: relative;
+}
+
+/* Overlay oscuro encima del fondo */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.75); /* un poco más oscuro */
+  z-index: -1;
+}
+
+/* Contenedor central */
+.contenedor {
+  max-width: 500px;
+  margin: 50px auto;
+  background: rgba(25, 25, 25, 0.95); /* gris carbón */
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+}
+
+/* Estrellas */
+.estrellas {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.star {
+  font-size: 42px;
+  color: #444; /* gris oscuro */
+  cursor: pointer;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.star:hover {
+  color: #ffd700; /* dorado */
+  transform: scale(1.2);
+}
+
+.star.checked {
+  color: #ffcc00; /* dorado brillante */
+}
+
+/* Comentarios */
+textarea {
+  width: 100%;
+  height: 90px;
+  margin-bottom: 15px;
+  padding: 12px;
+  resize: none;
+  font-size: 16px;
+  background: #121212; /* casi negro */
+  color: #f5f5f5;
+  border: 1px solid #333;
+  border-radius: 6px;
+}
+
+textarea::placeholder {
+  color: #000000;
+}
+
+/* Botón */
+button {
+  background-color: #2979ff; /* azul eléctrico */
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #1565c0; /* azul más oscuro */
+  transform: scale(1.05);
+}
+
+/* Resultado */
+#resultado {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #333;
+  display: none;
+  border-radius: 6px;
+  background: #1a1a1a;
+  color: #e0e0e0;
+}
+
+/* Encabezado */
+header {
+  background: rgba(20, 20, 20, 0.85);
+  padding: 25px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+  backdrop-filter: blur(6px);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+  color: #90caf9; /* azul suave */
+}
+
+header p {
+  color: #000000;
+}
+
+/* Navegación */
+nav {
+  background: rgba(15, 15, 15, 0.85);
+  padding: 12px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+
+nav a {
+  color: #90caf9;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #42a5f5; /* azul más brillante */
+}
+
+/* Secciones */
+section {
+  padding: 50px 20px;
+}
+
+/* Tarjetas */
+.card {
+  background-color: #1c1c1c;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 800px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+}
+
+/* Footer */
+footer {
+  background: #0d0d0d;
+  color: #777;
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #222;
+  margin-top: 40px;
+}
